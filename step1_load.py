@@ -4,7 +4,7 @@ from pathlib import Path
 import duckdb
 import pandas as pd
 
-RAW = Path("C:/Users/rimas/DesktopVUW PhD/Analytics/Data/consumers-price-index-september-2026-quarter-index-numbers.csv")
+RAW = Path("C:/Users/rimas/Desktop/VUW PhD/Analytics/Data/consumers-price-index-september-2026-quarter-index-numbers.csv")
 DB = Path("data/processed/cpi.duckdb")
 
 # Keep Period as text so it stays "2026.09"
