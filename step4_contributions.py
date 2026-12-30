@@ -5,7 +5,7 @@ import duckdb
 import openpyxl
 import pandas as pd
 
-XLSX = Path("data/raw/consumers-price-index-september-2026-quarter.xlsx")
+XLSX = Path("C:/Users/rimas/Desktop/VUW PhD/Analytics/Data/consumers-price-index-september-2026-quarter.xlsx")
 Path("outputs").mkdir(exist_ok=True)
 
 with duckdb.connect("data/processed/cpi.duckdb", read_only=True) as con:
